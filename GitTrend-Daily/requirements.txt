@@ -1,0 +1,8 @@
+# GitTrend-Daily 依赖清单
+# 安装：pip install -r requirements.txt
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+customtkinter>=5.2.0
+pystray>=0.19.5
+Pillow>=10.0.0
+schedule>=1.2.0
